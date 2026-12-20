@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#99db72">
+  <title>Empower Edutech | Career Counselling &amp; College Admissions</title>
+  <meta name="description" content="Choose a course, shortlist colleges and get personal help with admissions and scholarships in India and abroad. Your first counselling session is free.">
+  <link rel="icon" href="assets/book.svg">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<header class="mast wrap">
+  <div class="bar">
+    <a href="#home" class="brand" aria-label="Empower Edutech home">{{logo}}Empower Edutech</a>
+    <nav class="primary" aria-label="Main">
+      <a href="#about">About us</a>
+      <button type="button" class="services-btn" aria-controls="dropdown" aria-expanded="false">Services {{icon:caret-down}}</button>
+      <a href="#process">How it works</a>
+      <a href="#faq">FAQs</a>
+    </nav>
+    <button class="menu" aria-label="Open menu" aria-controls="directory" aria-expanded="false"><i></i><i></i></button>
+  </div>
+  <a href="#contact" class="consult">Free counselling {{icon:arrow-up-right}}</a>
+  <nav id="dropdown" aria-label="Services" hidden>
+    <a href="#services">All services {{icon:arrow-down}}</a>
+    {{serviceLinks}}
+  </nav>
+  <nav id="directory" aria-label="All sections" hidden>
+    <a href="#about">About us {{icon:arrow-down-right}}</a>
+    <a href="#services">Services {{icon:arrow-down-right}}</a>
+    <a href="#process">How it works {{icon:arrow-down-right}}</a>
+    <a href="#faq">FAQs {{icon:arrow-down-right}}</a>
+    <a href="#contact">Free counselling {{icon:arrow-down-right}}</a>
+    <div class="menu-foot"><a href="tel:+919446367687">{{icon:phone}} +91 94463 67687</a><button class="motion-switch" aria-pressed="true">Motion on</button></div>
+  </nav>
+</header>
+<div class="veil" hidden></div>
+<main id="main">
+  <div class="opening" id="home">
+    <section class="hero" aria-labelledby="title">
+      <div class="copy">
+        <h1 id="title"><span class="row"><span class="first"><svg class="burst" viewBox="0 0 90 81" fill="var(--sun)" aria-hidden="true"><path d="M17 12C25 3 41 34 49 48Q11 24 17 12M64 40Q43 -2 55 1Q67 0 64 40M41 64Q0 61 3 52Q9 43 41 64"/></svg>Your</span> <span>future,</span></span>
+          <span class="row"><span>your</span> <span class="under">way.<svg viewBox="0 0 280 36" fill="none" aria-hidden="true"><path d="M5 30Q113 -6 273 14Q284 19 270 20Q132 13 8 35Q-3 36 5 30Z" fill="var(--sun)"/></svg></span></span>
+        </h1>
+        <p>Career counselling and admissions support<br class="wide"> for students in India and abroad.</p>
+        <a class="button explore" href="#services">Explore services <b>{{icon:arrow-down}}</b></a>
+        <a class="button phone-consult" href="#contact">Free counselling {{icon:arrow-up-right}}</a>
+      </div>
+      <div class="air" aria-hidden="true">
+        <div class="player left">{{rider}}</div>
+        <div class="player right">{{surfer}}</div>
+      </div>
+      <svg class="breeze wind-left" viewBox="0 0 150 64" aria-hidden="true"><path d="M1 57C28 56 23 30 46 31C68 36 50 7 84 6C116 5 97 37 113 30Q141 25 150 54C98 38 73 51 1 57" fill="#fff"/></svg>
+      <svg class="breeze wind-right" viewBox="0 0 123 52" aria-hidden="true"><path d="M0 44C24 26 14 21 38 25C54 21 45 -4 65 2Q79 2 79 22C100 15 94 32 123 49Q63 37 0 44" fill="#fff"/></svg>
+      
+    </section>
+    <section id="about" class="about">
+      <div class="wrap about-inner">
+        <div class="about-art" aria-hidden="true">
+          <svg viewBox="0 0 520 510" class="trail" fill="none"><path d="M-60 270C126 426 219 529 329 429C414 352 351 300 315 317C237 356 314 469 480 400" stroke="var(--green)" stroke-width="25" stroke-linecap="round"/></svg>
+        </div>
+        <div class="intro">
+          <h2 class="reveal">A little guidance goes a long way.</h2>
+          <p>Which course fits your interests? Which colleges fit your budget? For over a decade, Empower Edutech has helped students and families in India answer those questions.</p>
+          <p>We work with you one to one, from exploring undergraduate and postgraduate courses to submitting your application.</p>
+          <a class="button" href="#contact">Talk to a counsellor <b>{{icon:arrow-up-right}}</b></a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section id="services" class="services wrap">
+    <h2 class="reveal">How we can help</h2>
+    <div class="grid">{{cards}}</div>
+  </section>
+  <section id="process" class="process">
+    <div class="wrap">
+      <h2 class="reveal">How it works</h2>
+      <div class="journey">
+        <svg class="route" viewBox="0 0 1200 188" preserveAspectRatio="none" aria-hidden="true">
+          <path id="flight" d="M-30 127C190 -60 425 192 580 109C696 47 583 -20 578 64C574 163 851 148 961 82Q1080 6 1217 126" fill="none" stroke="currentColor" stroke-dasharray="8 11" stroke-linecap="round" stroke-width="2"/>
+        </svg>
+        <div class="plane" aria-hidden="true"><svg viewBox="0 0 116 77"><path fill="white" d="M0 7L114 27L26 75L36 40Z"/><path fill="#a2c9fa" d="M35 39L114 27L45 49L3 59Z"/><path fill="#2689ed" d="M3 59L45 49L36 62Z"/></svg></div>
+      </div>
+      <ol>
+        <li><span>1</span><h3>Talk to us</h3><p>In a free first session, tell us about your interests, goals and budget.</p></li>
+        <li><span>2</span><h3>Compare options</h3><p>Shortlist courses with your counsellor. Check entry requirements, fees and scholarships.</p></li>
+        <li><span>3</span><h3>Apply with support</h3><p>We’ll help you prepare documents, submit applications and track replies from colleges.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section id="faq" class="faq wrap">
+    <h2 class="reveal">Good to know</h2>
+    <div class="questions">
+      <details><summary>Is my first counselling session free? {{icon:plus}}</summary><p>Yes. Your first conversation with an Empower Edutech counsellor is free. We’ll discuss your goals and agree on the next step together.</p></details>
+      <details><summary>What if I haven’t chosen a course? {{icon:plus}}</summary><p>That’s a good time to talk. Tell us about your favourite subjects and what you like doing. We’ll explore possible careers and the courses that lead to them.</p></details>
+      <details><summary>Can you help me study abroad? {{icon:plus}}</summary><p>Yes. We help students explore colleges in India and abroad. Let us know your preferred course, location and budget so we can discuss the options available.</p></details>
+      <details><summary>How do I know if I qualify for a scholarship? {{icon:plus}}</summary><p>Each institution sets its own criteria. We’ll check your course and academic background against the requirements and explain which documents to prepare.</p></details>
+      <details><summary>What is spot admission? {{icon:plus}}</summary><p>Some partner institutions accept applications through our office for available seats. We can check availability and eligibility with the institution before you apply.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap connect">
+      <div class="contact-left">
+        <h2 class="reveal">Let’s talk about your future.</h2>
+        <p>Your first counselling session is free.</p>
+        <div class="contact-links"><a href="tel:+919446367687">{{icon:phone}}+91 94463 67687</a>
+        <a href="mailto:empoweredutech07@gmail.com">{{icon:envelope-simple}}empoweredutech07@gmail.com</a></div>
+      </div>
+      <form id="enquiry">
+        <h3>Request a free session</h3>
+        <label>Your name<input name="student" autocomplete="name" placeholder="Full name" required maxlength="90" pattern=".*\S.*"></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="160"></label>
+        <label>What would you like help with?<select name="subject"><option>Choosing where to start</option>{{options}}</select></label>
+        <label>Message <span>(optional)</span><textarea name="message" rows="2" maxlength="550" placeholder="Courses, colleges or questions on your mind"></textarea></label>
+        <p class="form-hint" id="next-step">You’ll review the message before sending it by WhatsApp or email.</p>
+        <button class="button" type="submit" aria-describedby="next-step">Review enquiry <b>{{icon:arrow-right}}</b></button>
+      </form>
+      <div id="draft" hidden>
+        <h3>Review your enquiry</h3>
+        <p>Open WhatsApp or your email app, then send the message to request your free session.</p>
+        <div id="message"></div>
+        <div class="send"><a class="button" id="whatsapp" target="_blank" rel="noopener">WhatsApp {{icon:whatsapp-logo}}</a><a class="button" id="mail">Email {{icon:envelope-simple}}</a></div>
+        <div class="edit"><button id="revise">Edit details</button><button id="copy-message">Copy message</button></div>
+      </div>
+    </div>
+    <footer class="wrap">
+      <a class="brand" href="#home">{{logo}}Empower Edutech</a>
+      <button class="motion-switch footer-toggle" aria-pressed="true">Motion on</button>
+      <div class="social">
+        <a href="https://www.instagram.com/empoweredutech/" target="_blank" rel="noopener" aria-label="Instagram">{{icon:instagram-logo}}</a>
+        <a href="https://www.facebook.com/Empower-Edutech-102065444844145/" target="_blank" rel="noopener" aria-label="Facebook">{{icon:facebook-logo}}</a>
+        <a href="https://wa.me/919446367687" target="_blank" rel="noopener" aria-label="WhatsApp">{{icon:whatsapp-logo}}</a>
+      </div>
+      <a class="to-top" href="#home">Back to top {{icon:arrow-up}}</a>
+    </footer>
+  </section>
+</main>
+<dialog aria-labelledby="detail-title" aria-describedby="details" data-lenis-prevent>
+  <div class="detail-cover">
+    <h2 id="detail-title"></h2>
+    <button class="close" type="button" aria-label="Close service details" autofocus>{{icon:x}}</button>
+  </div>
+  <div class="description" data-lenis-prevent>
+    <p id="details"></p>
+    <a href="#contact" class="button" id="ask">Ask a counsellor <b>{{icon:arrow-down-right}}</b></a>
+  </div>
+</dialog>
+<script src="assets/gsap.min.js"></script>
+<script src="assets/ScrollTrigger.min.js"></script>
+<script src="assets/lenis.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
